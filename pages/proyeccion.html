@@ -12,185 +12,446 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/proyeccion.css">
 </head>
 
 <body>
-     <!-- ================= ENCABEZADO ================= -->
+    <!-- ================= ENCABEZADO ================= -->
     <header>
-        <h1>Mi Proyección Profesional</h1>
-        <p>Construyendo el camino hacia la excelencia en ingeniería de software, bases de datos y redes.</p>
+        <h1 class="display-1">Mi Proyección Profesional</h1>
+        <p class="lead">Construyendo el camino hacia la excelencia en Ingeniería en Tecnologias de la Información.
+        </p>
     </header>
 
     <!-- ================= MENÚ DE NAVEGACIÓN ================= -->
-    <nav>
-        <a href="#">Inicio</a>       <!-- Enlaces # por ahora, son simulados -->
-        <a href="#perfil-futuro">Perfil Futuro</a>
-        <a href="#metas">Metas</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#plan-mejora">Plan de Mejora</a>
-        <a href="#contacto-simulado">Contacto</a>
-        <!-- Enlace simulado al portafolio anterior, pero como proyecto nuevo va a # -->
-        <a href="#">Portafolio (Nuevo)</a> 
-    </nav>
+    <nav id="navegacion" class="nav nav-pills flex-column flex-sm-row mb-3 gap-2">
+        <div class="dropdown" data-bs-theme="light">
+            <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButtonLight"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Navegacion de Pagina
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButtonLight">
+                <li><a class="dropdown-item active" href="#perfil-futuro">Perfil Futuro</a></li>
+                <li><a class="dropdown-item" href="#metas">Ruta de Certificaciones</a></li>
+                <li><a class="dropdown-item" href="#habilidades">Habilidades</a></li>
+                <li><a class="dropdown-item" href="#plan-mejora">Plan de Acción</a></li>
+                <li><a class="dropdown-item" href="#empresas-objetivo">Empresas Objetivo</a></li>
+                <li><a class="dropdown-item" href="#formulario-contacto">Contacto Profesional</a></li>
+            </ul>
+        </div>
 
+        <a class="btn btn-light" href="../index.html">
+            <i class="fa-solid fa-house"></i> Inicio
+        </a>
+        <a class="btn btn-light" href="buscar.html"><i class="fa-solid fa-magnifying-glass"></i> Buscar</a>
+        <a class="btn btn-light" href="cto/contacto.html">
+            <i class="fa-solid fa-envelope"></i> Contacto
+        </a>
+        <a class="btn btn-light " href="portafolio.html"><i class="fa-solid fa-folder"></i>
+            Portafolio</a>
+        <a class="btn btn-light" href="proyeccion.html"><i class="fa-solid fa-chart-line"></i> Proyección</a>
+    </nav>
     <!-- ================= CONTENIDO PRINCIPAL ================= -->
     <main>
 
         <!-- Sección de bienvenida / Introducción -->
-        <section id="intro">
-            <h2>¿Hacia dónde me dirijo?</h2>
-            <p>Mi visión profesional es clara: convertirme en un <strong>ingeniero de software especializado en arquitectura de bases de datos y redes empresariales</strong>. Aspiro a contribuir en una organización de clase mundial, diseñando sistemas robustos, seguros y escalables que resuelvan problemas reales.</p>
-            <p>No solo quiero programar, quiero <strong>diseñar el esqueleto de datos y las redes que mueven la información global</strong>, garantizando eficiencia, integridad y disponibilidad 24/7.</p>
+        <section id="intro" class="card rounded bg-light mt-2">
+            <h2 class="display-2">¿Hacia dónde me dirijo como Ingeniero en TI?</h2>
+            <p class="lead">Mi visión profesional es clara: convertirme en un <strong>Ingeniero en Tecnologías de la
+                    Información</strong> altamente capacitado, capaz de diseñar, implementar y gestionar soluciones
+                tecnológicas integrales en grandes organizaciones. No solo quiero operar sistemas, quiero
+                <strong>diseñar la columna vertebral tecnológica</strong> que permita a las empresas ser más eficientes,
+                seguras y competitivas en
+                la era digital. Aspiro a trabajar en multinacionales del sector financiero, tecnológico o de servicios,
+                donde la innovación y la resiliencia de la infraestructura TI sean críticas para el negocio.
+            </p>
+            <p class="lead">No solo quiero programar, quiero <strong>diseñar el esqueleto de datos y las redes que
+                    mueven la información global</strong>, garantizando eficiencia, integridad y disponibilidad 24/7.
+            </p>
         </section>
 
         <!-- Sección: Perfil Profesional Futuro (Uso de article) -->
-        <section id="perfil-futuro">
-            <h2>Mi Perfil Profesional Ideal</h2>
+        <section id="perfil-futuro" class="card rounded bg-light">
+            <h2 class="display-2">Mi perfil profesional ideal como Ingeniero TI</h2>
             <article>
-                <h3>Arquitecto de Bases de Datos & Especialista en Redes</h3>
-                <p>En una empresa como <strong>Google, Amazon, Microsoft o una multinacional financiera</strong>, me visualizo liderando equipos para:</p>
-                <ul>
-                    <li>Diseñar e implementar bases de datos distribuidas de alta concurrencia.</li>
-                    <li>Optimizar consultas SQL y NoSQL para reducir latencia milisegundos.</li>
-                    <li>Configurar y asegurar redes corporativas complejas (VPN, firewalls, balanceadores de carga).</li>
-                    <li>Automatizar el monitoreo y mantenimiento de infraestructura crítica (DevOps + NetOps).</li>
+                <h3>Arquitecto de Soluciones Tecnológicas / Ingeniero de Infraestructura TI</h3>
+                <p class="lead">En una empresa grande, ya sea del rubro <strong>bancario, retail, tecnología o
+                        consultoría global</strong>, me visualizo liderando equipos multidisciplinarios y siendo
+                    responsable de:</p>
+                <ul class="list-group list-group-numbered">
+                    <li class="list-group-item">Diseñar y mantener la infraestructura tecnológica (servidores, redes,
+                        almacenamiento, nube híbrida).
+                    </li>
+                    <li class="list-group-item">Implementar políticas de seguridad de la información y recuperación ante
+                        desastres.</li>
+                    <li class="list-group-item">Gestionar bases de datos corporativas garantizando integridad,
+                        disponibilidad y rendimiento.</li>
+                    <li class="list-group-item">Automatizar procesos de monitoreo, respaldos y despliegue de software.
+                    </li>
                 </ul>
             </article>
         </section>
 
         <!-- Sección: Metas Académicas y Certificaciones -->
-        <section id="metas">
-            <h2>Metas Académicas y Certificaciones</h2>
-            
-            <!-- Tabla de plan de estudios / certificaciones -->
-            <table border="1">
-                <caption>Hoja de ruta de certificaciones 2025 - 2027</caption>
-                <thead>
-                    <tr>
-                        <th>Área</th>
-                        <th>Certificación / Curso</th>
-                        <th>Institución / Proveedor</th>
-                        <th>Fecha Estimada</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Bases de Datos</td>
-                        <td>Oracle Certified Professional (OCP)</td>
-                        <td>Oracle University</td>
-                        <td>Dic 2025</td>
-                    </tr>
-                    <tr>
-                        <td>Bases de Datos</td>
-                        <td>MongoDB Developer Certification</td>
-                        <td>MongoDB University</td>
-                        <td>Abr 2026</td>
-                    </tr>
-                    <tr>
-                        <td>Redes</td>
-                        <td>Cisco CCNA (200-301)</td>
-                        <td>Cisco Networking Academy</td>
-                        <td>Ago 2026</td>
-                    </tr>
-                    <tr>
-                        <td>Redes y Seguridad</td>
-                        <td>CompTIA Security+</td>
-                        <td>CompTIA</td>
-                        <td>Ene 2027</td>
-                    </tr>
-                    <tr>
-                        <td>DevOps / Cloud</td>
-                        <td>AWS Certified Solutions Architect</td>
-                        <td>Amazon Web Services</td>
-                        <td>Jun 2027</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+        <section id="metas" class="card rounded bg-light mt-2">
+            <h2 class="display-2">Mi ruta de certificaciones y especialización</h2>
+            <p class="lead">Para alcanzar mi perfil ideal, he planificado obtener las siguientes certificaciones
+                reconocidas en la industria. Cada una fortalecerá competencias clave en infraestructura, seguridad,
+                datos y nube.</p>
 
+            <!-- Tabla responsiva con Bootstrap -->
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <caption class="text-center">Hoja de ruta de certificaciones 2026 - 2028</caption>
+                    <thead>
+                        <tr>
+                            <th>Área</th>
+                            <th>Certificación / Curso</th>
+                            <th>Institución / Proveedor</th>
+                            <th>Fecha Estimada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Redes</td>
+                            <td>Cisco CCNA (200-301)</td>
+                            <td>Cisco Networking Academy</td>
+                            <td>Dic 2026</td>
+                        </tr>
+                        <tr>
+                            <td>Sistemas Operativos</td>
+                            <td>LPIC-1 (Linux Professional Institute)</td>
+                            <td>Linux Professional Institute</td>
+                            <td>Abr 2026</td>
+                        </tr>
+                        <tr>
+                            <td>Seguridad Informática</td>
+                            <td>CompTIA Security+</td>
+                            <td>CompTIA</td>
+                            <td>Ago 2026</td>
+                        </tr>
+                        <tr>
+                            <td>Nube / Infraestructura</td>
+                            <td>AWS Cloud Practitioner</td>
+                            <td>Amazon Web Services</td>
+                            <td>Ene 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Bases de Datos</td>
+                            <td>Oracle Database SQL Certified Associate</td>
+                            <td>Oracle University</td>
+                            <td>Jun 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Metodologías IT</td>
+                            <td>ITIL 4 Foundation</td>
+                            <td>AXELOS / PeopleCert</td>
+                            <td>Oct 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Ciberseguridad Avanzada</td>
+                            <td>Certified Ethical Hacker (CEH)</td>
+                            <td>EC-Council</td>
+                            <td>Feb 2028</td>
+                        </tr>
+                        <tr>
+                            <td>Gestión de Proyectos</td>
+                            <td>Scrum Master Certified (SMC)</td>
+                            <td>Scrum.org</td>
+                            <td>Jun 2028</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
         <!-- Sección: Habilidades a fortalecer (con progress/meter para simular nivel actual y meta) -->
-        <section id="habilidades">
-            <h2>Habilidades por Desarrollar</h2>
-            <p>Nivel actual vs. nivel deseado al alcanzar mi meta profesional:</p>
-            
-            <div>
-                <p> <strong>SQL Avanzado (Optimización, PL/SQL, Transacciones)</strong> </p>
-                <label>Nivel actual:</label>
-                <progress value="55" max="100"></progress> 55%
-                <br>
-                <label>Nivel meta:</label>
-                <meter value="95" min="0" max="100" optimum="100"></meter> 95%
-            </div>
-            
-            <div>
-                <p> <strong>Diseño de Redes (Cisco, Enrutamiento, VLANs, Seguridad Perimetral)</strong> </p>
-                <label>Nivel actual:</label>
-                <progress value="40" max="100"></progress> 40%
-                <br>
-                <label>Nivel meta:</label>
-                <meter value="90" min="0" max="100" optimum="100"></meter> 90%
-            </div>
+        <section id="habilidades" class="card rounded bg-light mt-2">
+            <h2 class="display-2">Habilidades por Desarrollar</h2>
+            <p class="lead">Nivel actual vs. nivel deseado al alcanzar mi meta profesional como Ingeniero en TI:</p>
 
-            <div>
-                <p> <strong>Programación Backend (Python, Node.js, APIs)</strong> </p>
-                <label>Nivel actual:</label>
-                <progress value="65" max="100"></progress> 65%
-                <br>
-                <label>Nivel meta:</label>
-                <meter value="90" min="0" max="100" optimum="100"></meter> 90%
-            </div>
+            <div class="row">
 
-            <div>
-                <p> <strong>Arquitectura Cloud (AWS, Azure, GCP)</strong> </p>
-                <label>Nivel actual:</label>
-                <progress value="30" max="100"></progress> 30%
-                <br>
-                <label>Nivel meta:</label>
-                <meter value="85" min="0" max="100" optimum="100"></meter> 85%
+                <div class="col">
+                    <p><strong>Administración de Servidores (Windows Server, Linux)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="45" max="100"></progress> 45%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="90" min="0" max="100" optimum="100"></meter> 90%
+                </div>
+
+                <div class="col">
+                    <p><strong>Redes y Conectividad (Cisco, VLANs, Enrutamiento, Firewalls)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="35" max="100"></progress> 35%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="85" min="0" max="100" optimum="100"></meter> 85%
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <p><strong>Seguridad Informática (Hardening, Análisis de Vulnerabilidades, SIEM)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="30" max="100"></progress> 30%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="85" min="0" max="100" optimum="100"></meter> 85%
+                </div>
+
+                <div class="col">
+                    <p><strong>Bases de Datos (SQL, Modelado, Respaldo, Optimización)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="50" max="100"></progress> 50%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="90" min="0" max="100" optimum="100"></meter> 90%
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <p><strong>Computación en la Nube (AWS, Azure, Despliegue de Servicios)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="25" max="100"></progress> 25%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="80" min="0" max="100" optimum="100"></meter> 80%
+                </div>
+
+                <div class="col">
+                    <p><strong>Automatización y Scripting (Bash, PowerShell, Python para TI)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="40" max="100"></progress> 40%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="85" min="0" max="100" optimum="100"></meter> 85%
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <p><strong>Gestión de Proyectos TI y Metodologías Ágiles (Scrum, ITIL)</strong></p>
+                    <label>Nivel actual:</label>
+                    <progress value="35" max="100"></progress> 35%
+                    <br>
+                    <label>Nivel meta:</label>
+                    <meter value="80" min="0" max="100" optimum="100"></meter> 80%
+                </div>
             </div>
         </section>
 
-        <!-- Sección: Plan de mejora y proyectos a futuro (uso de aside dentro de main es válido) -->
-        <section id="plan-mejora">
-            <h2>Plan de Acción y Proyectos Personales</h2>
-            <article>
-                <h3>Proyecto Integrador: "NetDataMonitor"</h3>
-                <p>Diseñar y construir un sistema de monitoreo de red que almacene métricas en tiempo real (ancho de banda, latencia, paquetes perdidos) en una base de datos InfluxDB (Time Series) y visualice alertas mediante un dashboard con Python/Django. Esto pondrá en práctica: redes, bases de datos y desarrollo backend.</p>
+        <!-- Sección: Plan de mejora y proyectos a futuro -->
+        <section id="plan-mejora" class="card border rounded bg-light mt-2">
+            <h2 class="display-2">Plan de Acción y Proyectos Personales</h2>
+
+            <article class="card text-dark bg-light mb-3">
+                <h3 class="card-header">Proyecto Integrador 1: "Laboratorio de Redes Empresariales"</h3>
+                <p class="card-body">Diseñar e implementar una red empresarial simulada usando Cisco Packet Tracer
+                    que incluya VLANs,
+                    DHCP, DNS, servidor web y políticas de firewall. Documentar toda la configuración, las
+                    direcciones IP, las tablas de enrutamiento y las reglas de seguridad aplicadas. Este proyecto
+                    pondrá en práctica todos los conceptos fundamentales de redes y conectividad.</p>
             </article>
-            <article>
-                <h3>Plan de acción inmediato</h3>
-                <ol>
-                    <li><strong>Fase 1 (Meses 1-6):</strong> Completar el CCNA 1 y 2 de Cisco, y cursos avanzados de SQL en plataformas como DataCamp o Coursera.</li>
-                    <li><strong>Fase 2 (Meses 7-12):</strong> Obtener la certificación OCA/OCP de Oracle y construir el proyecto NetDataMonitor.</li>
-                    <li><strong>Fase 3 (Meses 13-18):</strong> Estudiar para la certificación AWS Solutions Architect y postular a internships en empresas grandes.</li>
-                    <li><strong>Fase 4 (Meses 19-24):</strong> Consolidar conocimientos en redes con CCNA completo y participar en contribuciones open source de bases de datos.</li>
+
+            <article class="card text-dark bg-light mb-3">
+                <h3 class="card-header">Proyecto Integrador 2: "Dashboard de Monitoreo de Infraestructura IT"</h3>
+                <p class="card-body">Construir un sistema que monitoree el estado de servidores virtuales (CPU, RAM,
+                    disco, latencia
+                    de red, servicios críticos) y almacene las métricas en una base de datos MySQL. Los datos se
+                    visualizarán mediante un dashboard desarrollado con PHP o Python, que generará alertas
+                    automáticas ante caídas o umbrales críticos. Este proyecto integrará redes, bases de datos,
+                    programación y administración de sistemas.</p>
+            </article>
+
+            <article class="card text-dark bg-light mb-3">
+                <h3 class="card-header">Proyecto Integrador 3: "SIEM Casero con Wazuh"</h3>
+                <p class="card-body">Implementar un sistema de monitoreo de seguridad utilizando Wazuh (plataforma
+                    open source SIEM)
+                    para analizar logs de equipos virtuales, detectar comportamientos sospechosos y generar alertas
+                    en tiempo real. Documentar las reglas de correlación implementadas y las respuestas ante
+                    incidentes simulados.</p>
+            </article>
+
+            <article class="card text-dark bg-light mb-3">
+                <h3 class="card-header">Plan de acción por fases</h3>
+                <ol class="list-group list-group-numbered">
+                    <li class="list-group-item"><strong>Fase 1 (Semestres 5-6 de carrera):</strong> Consolidar
+                        fundamentos: certificación
+                        CCNA, profundizar en administración de Linux, mejorar scripting en Bash y Python, completar
+                        cursos de SQL intermedio.</li>
+                    <li class="list-group-item"><strong>Fase 2 (Semestres 7-8):</strong> Especialización:
+                        certificación CompTIA Security+,
+                        curso avanzado de bases de datos (Oracle), desarrollar el proyecto de monitoreo de
+                        infraestructura.</li>
+                    <li class="list-group-item"><strong>Fase 3 (Primer año post-grado):</strong> Certificaciones
+                        cloud (AWS Cloud
+                        Practitioner), experiencia laboral como ingeniero de soporte o administrador de sistemas
+                        junior, construir el laboratorio de redes completo.</li>
+                    <li class="list-group-item"><strong>Fase 4 (2 a 4 años después de titularme):</strong> Alcanzar
+                        el perfil de Ingeniero
+                        de Infraestructura TI o Especialista en Seguridad en una empresa grande, liderar proyectos
+                        de mejora tecnológica, obtener certificaciones avanzadas (CEH, ITIL, Scrum Master).</li>
                 </ol>
             </article>
 
             <!-- Aside dentro de una sección, perfectamente válido -->
-            <aside>
-                <h4>Recursos actuales para mi plan</h4>
-                <ul>
-                    <li>Cisco NetAcad (cursos gratuitos con mi universidad)</li>
-                    <li>Oracle Dev Gym (ejercicios prácticos de SQL)</li>
-                    <li>GitHub Student Developer Pack (acceso a herramientas)</li>
-                    <li>Comunidad: AWS User Group de mi ciudad</li>
+            <aside class="card rounded bg-light mt-2">
+                <h4 class="display-4">Recursos actuales para mi plan de formación</h4>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">Cisco NetAcad (cursos gratuitos provistos por mi universidad)</li>
+                    <li class="list-group-item">AWS Educate (beneficios exclusivos para estudiantes)</li>
+                    <li class="list-group-item">Laboratorios virtuales con VirtualBox y VMware Workstation</li>
+                    <li class="list-group-item">GitHub Student Developer Pack (acceso gratuito a herramientas
+                        profesionales)</li>
+                    <li class="list-group-item">Plataformas de práctica: TryHackMe, Hack The Box, SQLZoo, Packet
+                        Tracer</li>
+                    <li class="list-group-item">Comunidades: Discord de ciberseguridad, grupos de Linux en mi
+                        ciudad, AWS User Group local
+                    </li>
                 </ul>
             </aside>
         </section>
-        
+
         <!-- Sección de inspiración / Empresas objetivo -->
-        <section>
-            <h2>Empresas donde quiero aportar</h2>
-            <figure>
-                <!-- Aquí luego pondrías logos, por ahora solo texto -->
-                <img src="#" alt="Logo Google" style="width:100px; height:auto;"> 
-                <img src="#" alt="Logo Microsoft" style="width:100px; height:auto;">
-                <img src="#" alt="Logo Amazon Web Services" style="width:100px; height:auto;">
-                <figcaption>Gigantes tecnológicos donde la excelencia en bases de datos y redes es crítica.</figcaption>
+        <section id="empresas-objetivo" class="card rounded bg-light mt-2">
+            <h2 class="display-2">Empresas donde quiero aportar como Ingeniero en TI</h2>
+
+            <p class="lead">Mi meta es desarrollar mi carrera profesional en organizaciones que valoren la
+                innovación, la
+                seguridad de la información y la eficiencia operativa. Algunas de las empresas y sectores donde me
+                visualizo contribuyendo son:</p>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item"><strong>Sector Bancario y Financiero:</strong> Banco Pichincha, Banco
+                    Guayaquil, instituciones
+                    financieras internacionales (donde la seguridad y disponibilidad de la información son
+                    críticas).</li>
+                <li class="list-group-item"><strong>Corporaciones Tecnológicas y Telecomunicaciones:</strong> CNT,
+                    Claro, TATA Consultancy,
+                    Globant.</li>
+                <li class="list-group-item"><strong>Retail y Logística:</strong> Corporación El Rosado, DHL, Amazon
+                    (operaciones en
+                    Latinoamérica).</li>
+                <li class="list-group-item"><strong>Consultoría y Auditoría TI:</strong> Deloitte, PwC, EY (áreas de
+                    riesgo tecnológico,
+                    ciberseguridad y cumplimiento normativo).</li>
+                <li class="list-group-item"><strong>Startups tecnológicas con alto crecimiento</strong> en el
+                    ecosistema local y regional.
+                </li>
+            </ul>
+            <figure class="card rounded bg-light mt-2">
+                <figcaption>Empresas de aporte</figcaption>
+                <div id="carouselExample" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="../img/logos/banco_pichincha.png" class="rounded d-block w-100"
+                                alt="Logo Banco Pichincha" style="width: 100px;; height: 400px;;">
+                        </div>
+                        <div class="carousel-item active">
+                            <img src="../img/logos/claro.jpg" class="rounded d-block w-100" alt="Claro"
+                                style="width:100px; height: 400px;">
+                        </div>
+                        <div class="carousel-item active">
+                            <img src="../img/logos/amazon.png" class="rounded d-block w-100" alt="Logo Amazon"
+                                style="width:100px; height: 400px;">
+                        </div>
+                        <div class="carousel-item active">
+                            <img src="../img/logos/pwc.png" class="rounded d-block w-100" alt="Logo PwC"
+                                style="width:100px; height: 400px;">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev btn btn-outline-primary" type="button"
+                        data-bs-target="#carouselExample" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next btn btn-outline-primary" type="button"
+                        data-bs-target="#carouselExample" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
             </figure>
-            <p>Busco activamente oportunidades en empresas que valoren la ingeniería de precisión, la seguridad y el manejo eficiente de datos a gran escala.</p>
+
+            <p class="lead">Busco activamente oportunidades en empresas que valoren la ingeniería de precisión, la
+                seguridad de
+                la información, la gestión eficiente de la infraestructura tecnológica y el manejo adecuado de datos
+                a gran escala. Mi propósito es aportar en la modernización de sistemas, la implementación de buenas
+                prácticas de seguridad y la optimización de recursos tecnológicos, siempre alineado a los objetivos
+                estratégicos del negocio.</p>
+        </section>
+
+        <!-- Sección: Formulario de contacto profesional -->
+        <section id="formulario-contacto" class="card rounded bg-light mt-2">
+            <h2 class="display-2">¿Quieres contactarme?</h2>
+            <p class="lead">Si eres reclutador o deseas conectar conmigo profesionalmente, completa este breve
+                formulario.</p>
+
+            <form action="proyeccion.html" method="POST" class="row g-3 p-4">
+
+                <!-- Nombre completo -->
+                <div class="col md-6">
+                    <label for="nombre" class="form-label fw-bold">
+                        <i class="fa-solid fa-user"></i> Nombre completo:
+                    </label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej: María González"
+                        required>
+                </div>
+
+                <!-- Correo electrónico -->
+                <div class="col md-6">
+                    <label for="correo" class="form-label fw-bold">
+                        <i class="fa-solid fa-envelope"></i> Correo electrónico:
+                    </label>
+                    <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@empresa.com"
+                        required>
+                </div>
+
+                <!-- Motivo de contacto (select) -->
+                <div class="col-md-12">
+                    <label for="motivo" class="form-label fw-bold">
+                        <i class="fa-solid fa-tag"></i> Motivo de contacto:
+                    </label>
+                    <select class="form-select" id="motivo" name="motivo" required>
+                        <option value="" disabled selected>Seleccione una opción...</option>
+                        <option value="oportunidad_laboral">Oportunidad laboral / Prácticas</option>
+                        <option value="proyecto_colaboracion">Propuesta de proyecto o colaboración</option>
+                        <option value="mentoria">Mentoría / Charla profesional</option>
+                        <option value="consultoria">Consulta técnica sobre TI</option>
+                        <option value="otro">Otro motivo</option>
+                    </select>
+                </div>
+
+                <!-- Mensaje -->
+                <div class="col-md-12">
+                    <label for="mensaje" class="form-label fw-bold">
+                        <i class="fa-solid fa-comment"></i> Mensaje:
+                    </label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                        placeholder="Cuéntame brevemente el motivo de tu contacto..." required></textarea>
+                </div>
+
+                <!-- Checkbox de aceptación -->
+                <div class="col-md-12">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="aceptaTerminos" name="acepta_terminos"
+                            value="si" required>
+                        <label class="form-check-label" for="aceptaTerminos">
+                            Acepto que mis datos sean usados para contacto profesional.
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Botones -->
+                <div class="col-md-12 d-flex gap-3">
+                    <button type="submit" class="btn btn-success">
+                        <i class="fa-solid fa-paper-plane"></i> Enviar
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <i class="fa-solid fa-eraser"></i> Limpiar
+                    </button>
+                </div>
+            </form>
         </section>
     </main>
 
@@ -201,11 +462,11 @@
             <p>Proyecto independiente: <strong>PracticaBootstrap</strong> - HTML base para aplicar Bootstrap 5.</p>
             <p>Email simulado: jhon.proyeccion@ejemplo.com</p>
         </address>
-        
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
 </body>
 
 </html>
