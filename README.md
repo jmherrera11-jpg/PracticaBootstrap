@@ -1,69 +1,64 @@
-# PracticaCSSFinal - Responsive Web Design Project
+# PracticaBootstrap - Proyección Profesional con Bootstrap 5
 
-## Project Title
+## Nombre del Proyecto
 
-**PracticaCSSFinal** – A Multi-page Educational Website Demonstrating HTML Semantics, CSS Styling, and Responsive Design Principles.
+**PracticaBootstrap** – Página web responsiva que presenta la proyección profesional, académica y personal de un estudiante de Ingeniería en Tecnologías de la Información, desarrollada íntegramente con Bootstrap 5 y CSS personalizado.
 
-## Project Description
+## Descripción General
 
-This project is an academic exercise developed as part of a Web Fundamentals course. The main objective is to create a complete, multi-page website that integrates and demonstrates key concepts of HTML5 and CSS3, with a strong focus on **responsive web design**.
+"Mi Proyección Profesional" es una página web responsiva desarrollada con Bootstrap 5 que presenta las metas académicas y profesionales de un estudiante de Ingeniería en Tecnologías de la Información. El sitio utiliza componentes como navbar con dropdown, cards, carrusel de imágenes, tabla responsiva, progress bars, meter y un formulario de contacto simplificado, combinados con CSS personalizado que mantiene la paleta de colores institucional (verde #1b7505, dorado #dba112 y oscuro #0d1910) y añade efectos hover en botones y tarjetas del plan de acción, logrando un diseño Mobile First totalmente adaptable a cualquier dispositivo.
 
-The website showcases practical applications of:
-- Semantic HTML tags (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`).
-- External CSS styling with separate files for global and page-specific styles.
-- Modern layout techniques using **Flexbox**.
-- Fully responsive behavior using **media queries** (adapts to screens ≤ 700px).
-- Form creation with `GET` method, input validation, and different field types.
-- Multimedia integration (images, video, audio, iframes).
-- A new portfolio page (`portafolio.html`) explaining core HTML and CSS concepts through cards, tables, and progress indicators.
+El proyecto demuestra la evolución del aprendizaje: desde estructura HTML semántica, pasando por estilos CSS puros, hasta el uso de un framework profesional como Bootstrap 5.
 
-The project serves as a practical portfolio piece demonstrating the ability to build a functional, attractive, and device-friendly website using only HTML and CSS.
+## Tecnologías Utilizadas
 
-## Folder Structure
-| Page | Screenshot |
+- **HTML5** – Estructura semántica y contenido.
+- **Bootstrap 5.3.8** – Framework CSS para diseño responsivo y componentes.
+- **CSS3** – Personalización de estilos y paleta de colores.
+- **Font Awesome 6.5.0** – Íconos para mejorar la comunicación visual.
+- **Git & GitHub** – Control de versiones y repositorio remoto.
+
+## Estructura de Carpetas
+| Figura | Captura |
 |------|------------|
 | **Folder Structure** | ![Folder Structure](img/screenshots/EstructuraCarpetas.png) |
 
+## Capturas de Pantalla
 
-## Screenshots
+### Vista Móvil (Mobile First)
 
-### Desktop View (width > 700px)
+| Figura | Descripción | Captura |
+|--------|-------------|---------|
+| **Figura 2** | Menú apilado verticalmente con dropdown | ![Menu Móvil](img/screenshots/figura2-menu-movil.png) |
+| **Figura 3** | Tabla responsiva con scroll horizontal | ![Tabla Móvil](img/screenshots/figura3-tabla-movil.png) |
+| **Figura 4** | Grid de habilidades en una columna | ![Grid Móvil](img/screenshots/figura4-grid-movil.png) |
+| **Figura 5** | Formulario apilado verticalmente | ![Formulario Móvil](img/screenshots/figura5-formulario-movil.png) |
 
-| Page | Screenshot |
-|------|------------|
-| **Home (index.html)** | ![Desktop View](img/screenshots/vista-escritorio.png) |
+### Vista Escritorio (Bootstrap)
 
-### Mobile View (width ≤ 700px)
+| Figura | Descripción | Captura |
+|--------|-------------|---------|
+| **Figura 6** | Menú de navegación horizontal con dropdown en escritorio | ![Menu Escritorio](img/screenshots/figura6-menu-escritorio.png) |
+| **Figura 7** | Tabla de certificaciones completa sin scroll | ![Tabla Escritorio](img/screenshots/figura7-tabla-escritorio.png) |
+| **Figura 8** | Grid de habilidades en dos columnas | ![Grid Escritorio](img/screenshots/figura8-grid-habilidades.png) |
+| **Figura 9** | Listas del plan de acción y recursos | ![Listas](img/screenshots/figura9-listas.png) |
+| **Figura 10** | Carrusel de imágenes de empresas objetivo | ![Carrusel](img/screenshots/figura10-carrusel.png) |
+| **Figura 11** | Formulario de contacto con dos columnas | ![Formulario](img/screenshots/figura11-formulario.png) |
 
-| Feature | Screenshot |
-|---------|------------|
-| **Home Page Mobile** | ![Mobile View](img/screenshots/vista-movil.png) |
-| **Navigation Menu (column layout)** | ![Menu Column](img/screenshots/menu-columna.png) |
-| **Responsive Form (stacked fields)** | ![Responsive Form](img/screenshots/formulario-apilado.png) |
-| **Responsive Table** | ![Responsive Table](img/screenshots/tabla-responsiva.png) |
-| **Portfolio Page** | ![Portfolio Page](img/screenshots/portafolio-page.png) |
-| **Responsive Image** | ![Responsive Image](img/screenshots/imagen-responsiva.png) |
+## Componentes Bootstrap Utilizados
 
-> **Note:** To test responsive behavior, use browser developer tools (F12 → Toggle device toolbar) or resize your browser window to 700px or less.
+- **Navbar / Dropdown** – Navegación responsiva con menú desplegable.
+- **Grid System** – Distribución de habilidades y formulario (`row`, `col`, `col-md-6`).
+- **Cards** – Encapsulado de proyectos y secciones (`card`, `card-header`, `card-body`).
+- **Table responsive** – Tabla con desplazamiento horizontal en móvil (`table-responsive`).
+- **List Group** – Listas numeradas y sin viñetas (`list-group-numbered`, `list-group-flush`).
+- **Carousel** – Carrusel de imágenes de empresas objetivo.
+- **Progress & Meter** – Barras de progreso de habilidades.
+- **Forms** – Formulario de contacto con validación (`form-control`, `form-select`, `form-check`).
+- **Buttons** – Botones personalizados (`btn-success`, `btn-secondary`).
 
-## Technologies Used
+## Instrucciones para Visualizar el Sitio
 
-- **HTML5** – Semantic markup, forms, multimedia, and structural elements.
-- **CSS3** – Styling, box model, Flexbox, custom properties, and transitions.
-- **Media Queries** – Responsive design breakpoint at 700px.
-- **Font Awesome 6.5.0** – Icons for enhanced visual communication.
-- **Git & GitHub** – Version control and remote repository hosting.
-
-## Author
-
-**Jhon Marcos Herrera Figueroa**  
-- Course: Web Fundamentals 29535  
-- Professor: Geovanny José Brito Casanova  
-- Institution: Ingeniería en Tecnologías de la Información y Comunicación  
-- Project: PracticaCSSFinal  
-- Purpose: Academic assignment to demonstrate understanding of responsive web design and CSS techniques.  
-- Location: Santo Domingo – Ecuador  
-- Date: May 2026
-
----
-*Last updated: June 2026*
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/jmherrera11-jpg/PracticaBootstrap.git
