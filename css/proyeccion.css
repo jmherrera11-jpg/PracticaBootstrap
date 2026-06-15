@@ -188,6 +188,26 @@ textarea:focus {
     height: 350px;
 }
 
+.carousel-item :active{
+    width: 100%;
+    height: 350px;
+}
+
+.carousel-inner {
+    width: 100%;
+    height: 400px;
+}
+
+img, video{
+    max-height: 100%;
+    min-height: 100%;
+}
+
+.carousel-item p{
+    max-height: 100%;
+    min-height: 100%;
+}
+
 
 /* ============================================================
    BLOQUE 12: RESPONSIVE
